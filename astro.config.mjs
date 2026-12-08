@@ -33,7 +33,7 @@ export default defineConfig({
           items: [
             {
               label: "最新号",
-              link: "volumes/13",
+              link: "volumes/14",
             },
             {
               label: "バックナンバー",
