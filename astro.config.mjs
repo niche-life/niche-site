@@ -32,7 +32,7 @@ export default defineConfig({
           label: "記事を読む",
           items: [
             {
-              label: "最新号",
+              label: "最新巻",
               link: "volumes/14",
             },
             {
