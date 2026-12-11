@@ -16,7 +16,7 @@
 [
   {
     "no": 1,
-    "title": "ニッチェ・ライフ 第1号",
+    "title": "ニッチェ・ライフ 第1巻",
     "url": "001/Niche001.pdf",
     "publishedDate": "2013/9/30",
     "image": "volume-1.jpg",
@@ -61,7 +61,7 @@ cp /path/to/new_cover.jpg src/assets/cover/volume-{番号}.jpg
 ```json
 {
   "no": 14, // 次の番号
-  "title": "ニッチェ・ライフ 第14号",
+  "title": "ニッチェ・ライフ 第14巻",
   "url": "014/Niche014.pdf", // 全巻PDFのパス
   "publishedDate": "2024/12/31",
   "image": "volume-14.jpg",

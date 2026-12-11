@@ -34,7 +34,7 @@ cp cover-image.jpg src/assets/cover/volume-13.jpg
 ```json
 {
   "no": 13,
-  "title": "ニッチェ・ライフ 第13号",
+  "title": "ニッチェ・ライフ 第13巻",
   "url": "013/Niche013.pdf",
   "publishedDate": "2024/10/30",
   "image": "volume-13.jpg",
